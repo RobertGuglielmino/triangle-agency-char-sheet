@@ -1,0 +1,101 @@
+[
+  {
+    "name": "R&D",
+    "primeDirective": "Out with the old. Each time you do the same thing twice, receive 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Uncover what someone really needs",
+      "Reinvent the wheel",
+      "Change someone's life. Permanently."
+    ],
+    "initialRequisition": "The Drawing Board",
+    "initialRequisitionDesc": "The squeak of markers on this board fortell great change. Once per mission, you may write a single sentence on the board. That sentence will come true within the day. However, Anomalous beings—and the Agency—are immune to its effects."
+  },
+  {
+    "name": "Public Relations",
+    "primeDirective": "Keep everything above board. Each time you lie, receive 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Create a distraction",
+      "Give a great excuse",
+      "Ensure they will never speak of this again"
+    ],
+    "initialRequisition": "Printing Press Release",
+    "initialRequisitionDesc": "This ancient, unwieldy printing press is kept in an old recreation room on an unused floor at Agency headquarters. Once per mission, you may use the Press to print a story which is then immediately published across all major local publications."
+  },
+  {
+    "name": "CEO",
+    "primeDirective": "Maintain the hierarchy. Each time you take an order, receive 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Make someone do what you want",
+      "Enjoy one of the finer things in life",
+      "Make a necessary sacrifice"
+    ],
+    "initialRequisition": "Expense Account",
+    "initialRequisitionDesc": "This enormous accountant's ledger is rumored to contain every purchase made in the history of mankind. Once per mission, you may write that the Agency has acquired something specific in the ledger and it becomes Agency property. You may use it during this mission, but the Agency makes decisions about it going forward."
+  },
+  {
+    "name": "Reception",
+    "primeDirective": "Remain ever vigilant. Each time you sit down, receive 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Interrogate someone",
+      "Commandeer someone's belongings",
+      "Close a door forever"
+    ],
+    "initialRequisition": "Moebius Circuit TV",
+    "initialRequisitionDesc": "You have access to an endless room in the Vault made entirely of television screens. Once per mission, you may enter this room and turn on one of the powered-down televisions within. When it's turned on, the TV shows you up to thirty minutes of footage of any moment in time from a place you've visited that day."
+  },
+  {
+    "name": "Intern",
+    "primeDirective": "They wouldn't ask if it wasn't important. Each time you deny a request, receive 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Confidently fail",
+      "Embarrass yourself for others' benefit",
+      "Bring something, screeching, to a halt"
+    ],
+    "initialRequisition": "Inherited Nametag",
+    "initialRequisitionDesc": "All Interns are given an endless packet of blank nametags. Once per mission, you may write the name of someone you met today on a nametag and apply it somewhere on your person. Everyone except other Agents will treat you as the named person for as long as you bear the nametag. You may only wear 1 nametag at a time."
+  },
+  {
+    "name": "Barista",
+    "primeDirective": "Keep the mood fresh. Each time you say someone's real name, receive 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Make someone feel welcome",
+      "Show off your specialized knowledge",
+      "Get someone's blood flowing"
+    ],
+    "initialRequisition": "Triple Shot Glass",
+    "initialRequisitionDesc": "This is a a special shot glass from the Vault Café. Once per mission, if this shot glass is used when pouring espresso from any espresso machine, the resulting shot can be poured into the mouth of a dead body to return them to life for ten minutes. (At that point, whether Anomalous or Mundane, that life cannot survive any amount of further harm.)"
+  },
+  {
+    "name": "Hotline",
+    "primeDirective": "Never say \"unfortunately.\" Each time you deliver bad news, receive 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Help someone unburden themselves",
+      "Take the blame",
+      "Connect someone to an unexpected fate"
+    ],
+    "initialRequisition": "Hold Music, Vol. 1.",
+    "initialRequisitionDesc": "You have a powerful tape player with a built-in speaker and one tape of bland, cheerful music. Once per mission, you can press play to immediately transport you and any nearby allies to a perfectly safe waiting room for up to 1 hour. When you return, all affected can place themselves anywhere in the room they left and no time has passed in the world around you."
+  },
+  {
+    "name": "Gravedigger",
+    "primeDirective": "Don't dirty innocent hands. Each time you touch something living, receieve 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Dig up some dirt",
+      "Clean up a mess",
+      "Bury a problem"
+    ],
+    "initialRequisition": "Dracula's Coffin",
+    "initialRequisitionDesc": "The coffin of the monster himself lies deep in the Vault, buried under layers of earth. Once per mission, you can exhume the coffin to place something inside that can fit. When the coffin is returned to the dirt, whatever you placed inside never existed. All memories of it are erased, and every effect it had on the world is ascribed to other sources."
+  },
+  {
+    "name": "Clown",
+    "primeDirective": "Keep them laughing. Each time you talk about feelings, receieve 1 Demerit.",
+    "sanctionedBehaviors": [
+      "Put on a show",
+      "Expose an embarrassing truth",
+      "Demand a smile"
+    ],
+    "initialRequisition": "The Fool's Cap",
+    "initialRequisitionDesc": "Once per mission, you may don the Fool's Cap given to all Agency Clowns. For one minute, anything you do inspires laughter and enjoyment, no matter the action. Following this minute, any mundane humans will remember all actions you took fondly. (This does not protect you from later viewers of the consequences.)"
+  }
+]
