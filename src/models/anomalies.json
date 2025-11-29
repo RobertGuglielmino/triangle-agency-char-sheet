@@ -1,263 +1,245 @@
 [
   {
     "name": "Catalogue",
-    "abilities": [
-      {
-        "abilityName": "Your Best Self",
-        "description": "Open a container large enough to fit you inside. Roll Duplicity.",
-        "success1": ", an alternate version of you is inside. They have one particular skill that is useful to your current situation (Whittling, Whistling, Whisking, etc). They return to their own reality within the hour.", 
-        "successHeader2": "On Triscendence", 
-        "success2": ", you gain an additional alternate self.", 
-        "failure": ", the alternate version of you is evil (from your perspective). They are committed to getting in your way until dealt with. They return to their own reality voluntarily only when satisfied with their changes to yours."
-      },
-      {
-        "abilityName": "You Might Also Like...",
-        "description": "Hold any object and roll Dynamism.",
-        "success1": ", the object changes to a similar—but different—version of the object. (A green coat becomes a blue coat, a stuffed bear becomes a stuffed tiger, room key #203 becomes room key #204.)", 
-        "successHeader2": "On every third 3", 
-        "success2": ", you may duplicate the object with an additional variant.", 
-        "failure": ", the object is replaced with something entirely different. It can no longer be changed."
-      },
-      {
-        "abilityName": "What's That Over There?",
-        "description": "You may say the phrase \"What's that over there?\" and then describe an object that has always been in the room. Roll Attentiveness.",
-        "success1": ", the object can be anything that fits unobtrusively in the room. It can only feature details or information you would know.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may add another object.", 
-        "failure": ", the GM will describe a different object that is now there, and it is either obviously out of place or extremely inconvenient. Can easily lead to Loose Ends."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["Your Best Self", "You Might Also Like...", "What's That Over There?"],
+      "description": [
+        "Open a container large enough to fit you inside. Roll Duplicity.",
+        "Hold any object and roll Dynamism.",
+        "You may say the phrase \"What's that over there?\" and then describe an object that has always been in the room. Roll Attentiveness."
+      ],
+      "success1": [
+        " an alternate version of you is inside. They have one particular skill that is useful to your current situation (Whittling, Whistling, Whisking, etc). They return to their own reality within the hour.",
+        " the object changes to a similar—but different—version of the object. (A green coat becomes a blue coat, a stuffed bear becomes a stuffed tiger, room key #203 becomes room key #204.)",
+        " the object can be anything that fits unobtrusively in the room. It can only feature details or information you would know."
+      ],
+      "successHeader2": ["On Triscendence", "On every third 3", "For each additional 3 above 1"],
+      "success2": [
+        " you gain an additional alternate self.",
+        " you may duplicate the object with an additional variant.",
+        " you may add another object."
+      ],
+      "failure": [
+        " the alternate version of you is evil (from your perspective). They are committed to getting in your way until dealt with. They return to their own reality voluntarily only when satisfied with their changes to yours.",
+        " the object is replaced with something entirely different. It can no longer be changed.",
+        " the GM will describe a different object that is now there, and it is either obviously out of place or extremely inconvenient. Can easily lead to Loose Ends."
+      ]
+    }
   },
   {
     "name": "Manifold",
-    "abilities": [
-      {
-        "abilityName": "I Know A Shortcut",
-        "description": "When you want to get somewhere in a hurry, say the phrase \"I know a shortcut!\" and then describe a short path to the discussed location. Roll Initiative.",
-        "success1": ", your directions are correct, no matter how impossible, for yourself. This shortcut disappears once it has been used.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", an additional person may use your shortcut.", 
-        "failure": ", your shortcut leads somewhere very inconvenient instead of the desired location, and it is persistent and visible to anyone."
-      },
-      {
-        "abilityName": "Gyre the Gimbal",
-        "description": "Adjust your balance and roll Professionalism.",
-        "success1": ", you change the direction of gravity up to 90 degrees in a direction of your choosing. If you're in a room, it affects only that room. If you're outside, it affects everything within about 30 yards. This effect lasts until you make another roll.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", Choose one: The change doesn't affect a single target, such as yourself. The range is infinite for a single target. A single target's gravity is rotated further than 90 degrees.", 
-        "failure": ", You become unmoored from gravity. For at least an hour your body acts as if it is in a Og environment. Anyone who sees this will become a Loose End."
-      },
-      {
-        "abilityName": "Just Keep Walking...",
-        "description": "When you give someone directions, are fleeing from a pursuer, or know where someone is going, you may attempt to trap them in a maze or endless hallway. Roll Persistence.",
-        "success1": ", they remain trapped until you make another roll.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may trap an additional target or make the maze last for additional rolls past the first.",
-        "failure": ", you speed them immediately along to their destination-they reach their target, or catch you, immediately."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["I Know A Shortcut", "Gyre the Gimbal", "Just Keep Walking..."],
+      "description": [
+        "When you want to get somewhere in a hurry, say the phrase \"I know a shortcut!\" and then describe a short path to the discussed location. Roll Initiative.",
+        "Adjust your balance and roll Professionalism.",
+        "When you give someone directions, are fleeing from a pursuer, or know where someone is going, you may attempt to trap them in a maze or endless hallway. Roll Persistence."
+      ],
+      "success1": [
+        " your directions are correct, no matter how impossible, for yourself. This shortcut disappears once it has been used.",
+        " you change the direction of gravity up to 90 degrees in a direction of your choosing. If you're in a room, it affects only that room. If you're outside, it affects everything within about 30 yards. This effect lasts until you make another roll.",
+        " they remain trapped until you make another roll."
+      ],
+      "successHeader2": ["For each additional 3 above 1", "For each additional 3 above 1", "For each additional 3 above 1"],
+      "success2": [
+        " an additional person may use your shortcut.",
+        " Choose one: The change doesn't affect a single target, such as yourself. The range is infinite for a single target. A single target's gravity is rotated further than 90 degrees.",
+        " you may trap an additional target or make the maze last for additional rolls past the first."
+      ],
+      "failure": [
+        " your shortcut leads somewhere very inconvenient instead of the desired location, and it is persistent and visible to anyone.",
+        " You become unmoored from gravity. For at least an hour your body acts as if it is in a Og environment. Anyone who sees this will become a Loose End.",
+        " you speed them immediately along to their destination-they reach their target, or catch you, immediately."
+      ]
+    }
   },
   {
     "name": "Timepiece",
-    "abilities": [
-      {
-        "abilityName": "We've Got Time.",
-        "description": "When you or a target are in a hurry to complete a task, you may check your timepiece and say the phrase \"We've got time.\" Roll Professionalism.",
-        "success1": ", you're right. Your pursuer is just too slow, or the full moon is not quite ready to rise until you're done-as long as the task is focused on and approached genuinely.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you gain an additional minute of preparation before the deadline hits for other activities.",
-        "failure": ", you are catastrophically, terribly wrong- and you don't know until it's too late. Your pursuer takes you by surprise, the deadline has already passed...where did all the time go?"
-      },
-      {
-        "abilityName": "Overclock",
-        "description": "When you or an ally rolls for an Anomaly Ability other than this one, after seeing the result, you may roll Initiative.",
-        "success1": ", you send them back in time to overlap their own effect, allowing them to use the ability a second time with the same roll. (The copy roll does not generate Chaos or Triscendence effects.)", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you add one 3 to the target or copy roll. (This effect can exceed 6).",
-        "failure": ", you and your ally both take 1 Harm, and your ally is confused by the shift in time- automatically failing the target roll, regardless of the original result. (Chaos is generated normally based on the original result.)"
-      },
-      {
-        "abilityName": "Remember When?",
-        "description": "Make someone feel an overwhelming rush of nostalgia for the time they let slip away. Roll Empathy.",
-        "success1": ", all past events, even recent ones, feel wistfully far away. The target is desperate to talk about their past, and easily led toward subjects you're interested in-even typically secret or classified ones.", 
-        "successHeader2": "On every third 3", 
-        "success2": ", you may request a particular memory or sequence be described in perfect detail-the GM will paint the entire scene, and it will not suffer the natural decay of memory. This effect can reveal information behind even Anomalous memory blockages or wipes.", 
-        "failure": ", the target becomes lost in their memories. They are overcome with emotion, and are useless for gathering information. Returning to the present will take time and care. Their condition generates at least one Loose End."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["We've Got Time.", "Overclock", "Remember When?"],
+      "description": [
+        "When you or a target are in a hurry to complete a task, you may check your timepiece and say the phrase \"We've got time.\" Roll Professionalism.",
+        "When you or an ally rolls for an Anomaly Ability other than this one, after seeing the result, you may roll Initiative.",
+        "Make someone feel an overwhelming rush of nostalgia for the time they let slip away. Roll Empathy."
+      ],
+      "success1": [
+        " you're right. Your pursuer is just too slow, or the full moon is not quite ready to rise until you're done-as long as the task is focused on and approached genuinely.",
+        " you send them back in time to overlap their own effect, allowing them to use the ability a second time with the same roll. (The copy roll does not generate Chaos or Triscendence effects.)",
+        " all past events, even recent ones, feel wistfully far away. The target is desperate to talk about their past, and easily led toward subjects you're interested in-even typically secret or classified ones."
+      ],
+      "successHeader2": ["For each additional 3 above 1", "For each additional 3 above 1", "On every third 3"],
+      "success2": [
+        " you gain an additional minute of preparation before the deadline hits for other activities.",
+        " you add one 3 to the target or copy roll. (This effect can exceed 6).",
+        " you may request a particular memory or sequence be described in perfect detail-the GM will paint the entire scene, and it will not suffer the natural decay of memory. This effect can reveal information behind even Anomalous memory blockages or wipes."
+      ],
+      "failure": [
+        " you are catastrophically, terribly wrong- and you don't know until it's too late. Your pursuer takes you by surprise, the deadline has already passed...where did all the time go?",
+        " you and your ally both take 1 Harm, and your ally is confused by the shift in time- automatically failing the target roll, regardless of the original result. (Chaos is generated normally based on the original result.)",
+        " the target becomes lost in their memories. They are overcome with emotion, and are useless for gathering information. Returning to the present will take time and care. Their condition generates at least one Loose End."
+      ]
+    }
   },
   {
     "name": "Gun",
-    "abilities": [
-      {
-        "abilityName": "Eliminate",
-        "description": "You may remove an established, mundane object or person from the equation permanently by targeting them with your Gun. Once, they existed. Now they do not. Roll Dynamism.",
-        "success1": ", the target disappears without a trace.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", an additional person may use your shortcut.",
-        "failure": ", the target is killed. An object is destroyed, a living creature dies. This fact is visible, obvious, and potentially horrifying."
-      },
-      {
-        "abilityName": "Quick Draw",
-        "description": "When something tries to harm you, retaliate and roll Initiative.",
-        "success1": ", you shot first. The aggressor is harmed before their attack and they do not succeed.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may choose an additional target to harm or Eliminate a target you've already harmed with this ability, regardless of their Stability.",
-        "failure": ", you misfire. Something or someone important to you is damaged, and the original attack against you proceeds as planned."
-      },
-      {
-        "abilityName": "Open Carry",
-        "description": "The threat of your Gun is so great that even the mundane can sense it. Make your options clear and roll Presence.",
-        "success1": ", a target you are focusing on is intimidated enough to do what you want. However, the GM rolls chooses one consequence from the following. The Target(s) will: Remember Your Face, React with Extreme Fear, Contact the Authorities, Seek Retribution.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may either remove an option from the possible consequences or add an additional target. (i.e., six 3s could mean no consequences and 2 targets, or 5 targets and all potential consequences.)",
-        "failure": ", the target is unafraid. They become immune to all effects of your Gun, and will likely retaliate in immediate and dangerous ways."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["Eliminate", "Quick Draw", "Open Carry"],
+      "description": [
+        "You may remove an established, mundane object or person from the equation permanently by targeting them with your Gun. Once, they existed. Now they do not. Roll Dynamism.",
+        "When something tries to harm you, retaliate and roll Initiative.",
+        "The threat of your Gun is so great that even the mundane can sense it. Make your options clear and roll Presence."
+      ],
+      "success1": [
+        " the target disappears without a trace.",
+        " you shot first. The aggressor is harmed before their attack and they do not succeed.",
+        " a target you are focusing on is intimidated enough to do what you want. However, the GM rolls chooses one consequence from the following. The Target(s) will: Remember Your Face, React with Extreme Fear, Contact the Authorities, Seek Retribution."
+      ],
+      "successHeader2": ["For each additional 3 above 1", "For each additional 3 above 1", "For each additional 3 above 1"],
+      "success2": [
+        " an additional person may use your shortcut.",
+        " you may choose an additional target to harm or Eliminate a target you've already harmed with this ability, regardless of their Stability.",
+        " you may either remove an option from the possible consequences or add an additional target. (i.e., six 3s could mean no consequences and 2 targets, or 5 targets and all potential consequences.)"
+      ],
+      "failure": [
+        " the target is killed. An object is destroyed, a living creature dies. This fact is visible, obvious, and potentially horrifying.",
+        " you misfire. Something or someone important to you is damaged, and the original attack against you proceeds as planned.",
+        " the target is unafraid. They become immune to all effects of your Gun, and will likely retaliate in immediate and dangerous ways."
+      ]
+    }
   },
   {
     "name": "Drain",
-    "abilities": [
-      {
-        "abilityName": "Universal Recipient",
-        "description": "When you are harmed, you may roll Persistence.",
-        "success1": ", select a nearby living human or anomaly other than what harmed you. They are harmed instead, and you are unhurt.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may choose an additional target who also receives that harm.",
-        "failure": ", your pain cycles back on itself, and you are dealt that harm doubly. If there would be additional harm after your death, it finds additional nearby targets until it is all dealt."
-      },
-      {
-        "abilityName": "Would You Like Some More?",
-        "description": "To you, desire is a bucket. Poke a hole in it by saying \"Would you like some more?\" and roll Empathy.",
-        "success1": ", the target you are focusing on is very interested in more of the last thing they enjoyed, as identified by you and the holder of the character. (Ex: attention, affection, ice cream, rest) This does not create an addiction or a compulsion, but makes that thing, if it's available, into leverage or distraction far beyond its worth.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may spread their desire among other nearby targets to similar effect.",
-        "failure": ", the target develops a loathing for the last thing they enjoyed. Your suggestion of more is insulting to them, and even thinking about that thing is revolting to them from now on."
-      },
-      {
-        "abilityName": "Borrow",
-        "description": "You may choose a feature of a mundane target and take it for yourself. Their face, their voice, their love, their fingerprints-now you have it, and they do not. Roll Duplicity.",
-        "success1": ", this effect lasts for up to one hour.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may choose one:\n\nThe target keeps a flawed version what's borrowed\n\nThe effect lasts an additional hour\n\nYou may share what's borrowed with 1 other target", 
-        "failure": ", the target loses what you've taken permanently, and no one gets it. They remember what they have lost."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["Universal Recipient", "Would You Like Some More?", "Borrow"],
+      "description": [
+        "When you are harmed, you may roll Persistence.",
+        "To you, desire is a bucket. Poke a hole in it by saying \"Would you like some more?\" and roll Empathy.",
+        "You may choose a feature of a mundane target and take it for yourself. Their face, their voice, their love, their fingerprints-now you have it, and they do not. Roll Duplicity."
+      ],
+      "success1": [
+        " select a nearby living human or anomaly other than what harmed you. They are harmed instead, and you are unhurt.",
+        " the target you are focusing on is very interested in more of the last thing they enjoyed, as identified by you and the holder of the character. (Ex: attention, affection, ice cream, rest) This does not create an addiction or a compulsion, but makes that thing, if it's available, into leverage or distraction far beyond its worth.",
+        " this effect lasts for up to one hour."
+      ],
+      "successHeader2": ["For each additional 3 above 1", "For each additional 3 above 1", "For each additional 3 above 1"],
+      "success2": [
+        " you may choose an additional target who also receives that harm.",
+        " you may spread their desire among other nearby targets to similar effect.",
+        " you may choose one:\n\nThe target keeps a flawed version what's borrowed\n\nThe effect lasts an additional hour\n\nYou may share what's borrowed with 1 other target"
+      ],
+      "failure": [
+        " your pain cycles back on itself, and you are dealt that harm doubly. If there would be additional harm after your death, it finds additional nearby targets until it is all dealt.",
+        " the target develops a loathing for the last thing they enjoyed. Your suggestion of more is insulting to them, and even thinking about that thing is revolting to them from now on.",
+        " the target loses what you've taken permanently, and no one gets it. They remember what they have lost."
+      ]
+    }
   },
   {
     "name": "Absence",
-    "abilities": [
-      {
-        "abilityName": "Missed!",
-        "description": "They never seem to know where you are. When something might touch or harm you, you can say \"Missed!\" and roll Initiative.",
-        "success1": ", you were always somewhere else nearby-perhaps behind or on top of what tried to touch you.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", another target may be moved with you to the new location.",
-        "failure": ", the target moves instead-to hurt another, to an angle that deals additional Harm, or to a very inconvenient place."
-      },
-      {
-        "abilityName": "Negatives",
-        "description": "Inspect the place where something once was. Dive into the empty space and roll Attentiveness.",
-        "success1": ", you can see the history of the place you're inspecting. If a note was removed, you know what it read-if an object was stolen, you know what it was and how it left.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may add one sentence about what is lost, and that sentence is true.",
-        "failure": ", there's too much loss. You become overwhelmed by the history of the location you're in, and receive 1 Harm-in addition to any Loose Ends caused by your visible, painful reaction."
-      },
-      {
-        "abilityName": "Unbound",
-        "description": "If something is in your way or holding you back, roll Subtlety.",
-        "success1": ", you can pass directly through it. You become intangible and can move easily through walls, chains, and other obstructions for 1 hour.", 
-        "successHeader2": "On every third 3", 
-        "success2": ", you may choose one additional effect:\n\nYou become invisible\n\nYou become unmemorable to 1 observer\n\nYou bring 1 person with you",
-        "failure": ", you lose control of your physical form and become unstable. You are unable to manipulate physical space but can still be harmed for the remainder of the mission or until you die, whichever comes first."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["Missed!", "Negatives", "Unbound"],
+      "description": [
+        "They never seem to know where you are. When something might touch or harm you, you can say \"Missed!\" and roll Initiative.",
+        "Inspect the place where something once was. Dive into the empty space and roll Attentiveness.",
+        "If something is in your way or holding you back, roll Subtlety."
+      ],
+      "success1": [
+        " you were always somewhere else nearby-perhaps behind or on top of what tried to touch you.",
+        " you can see the history of the place you're inspecting. If a note was removed, you know what it read-if an object was stolen, you know what it was and how it left.",
+        " you can pass directly through it. You become intangible and can move easily through walls, chains, and other obstructions for 1 hour."
+      ],
+      "successHeader2": ["For each additional 3 above 1", "For each additional 3 above 1", "On every third 3"],
+      "success2": [
+        " another target may be moved with you to the new location.",
+        " you may add one sentence about what is lost, and that sentence is true.",
+        " you may choose one additional effect:\n\nYou become invisible\n\nYou become unmemorable to 1 observer\n\nYou bring 1 person with you"
+      ],
+      "failure": [
+        " the target moves instead-to hurt another, to an angle that deals additional Harm, or to a very inconvenient place.",
+        " there's too much loss. You become overwhelmed by the history of the location you're in, and receive 1 Harm-in addition to any Loose Ends caused by your visible, painful reaction.",
+        " you lose control of your physical form and become unstable. You are unable to manipulate physical space but can still be harmed for the remainder of the mission or until you die, whichever comes first."
+      ]
+    }
   },
   {
     "name": "Whisper",
-    "abilities": [
-      {
-        "abilityName": "Say Again?",
-        "description": "You may respond to a spoken sentence with the phrase \"Say again?\" and then you may tell the group what the target says instead of what they said initially. Roll Presence.",
-        "success1": ", the target believes that the new sentence is what they meant.", 
-        "successHeader2": "On Triscendence", 
-        "success2": ", you may speak for the target at any time in the next hour.", 
-        "failure": ", the target is unaffected, and for the next 3 hours you can only speak using the words in the sentence you intended for them."
-      },
-      {
-        "abilityName": "Tip of the Tongue",
-        "description": "Open your mind to the thoughts of someone nearby. Let their words reach your voice and Roll Empathy.",
-        "success1": ", you say what the target wishes they were saying right now.", 
-        "successHeader2": "On every third 3", 
-        "success2": ", you may ask a question about something currently relevant to the target and receive an answer from the GM. (The answer must be spoken out loud by your character.)",
-        "failure": ", you admit something you don't want anyone to know."
-      },
-      {
-        "abilityName": "Silence",
-        "description": "Open your mouth and emit a sound that adjusts frequency to cancel out the sounds you make. Roll Subtlety.",
-        "success1": ", none of your actions make a sound until you make another roll.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you can silence the actions of one additional target within 10ft of you.",
-        "failure": ", your frequency becomes imbalanced and you greatly amplify all sounds you make for the next hour."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["Say Again?", "Tip of the Tongue", "Silence"],
+      "description": [
+        "You may respond to a spoken sentence with the phrase \"Say again?\" and then you may tell the group what the target says instead of what they said initially. Roll Presence.",
+        "Open your mind to the thoughts of someone nearby. Let their words reach your voice and Roll Empathy.",
+        "Open your mouth and emit a sound that adjusts frequency to cancel out the sounds you make. Roll Subtlety."
+      ],
+      "success1": [
+        " the target believes that the new sentence is what they meant.",
+        " you say what the target wishes they were saying right now.",
+        " none of your actions make a sound until you make another roll."
+      ],
+      "successHeader2": ["On Triscendence", "On every third 3", "For each additional 3 above 1"],
+      "success2": [
+        " you may speak for the target at any time in the next hour.",
+        " you may ask a question about something currently relevant to the target and receive an answer from the GM. (The answer must be spoken out loud by your character.)",
+        " you can silence the actions of one additional target within 10ft of you."
+      ],
+      "failure": [
+        " the target is unaffected, and for the next 3 hours you can only speak using the words in the sentence you intended for them.",
+        " you admit something you don't want anyone to know.",
+        " your frequency becomes imbalanced and you greatly amplify all sounds you make for the next hour."
+      ]
+    }
   },
   {
     "name": "Grow",
-    "abilities": [
-      {
-        "abilityName": "I'll Cover You!",
-        "description": "When a nearby target would be harmed, you may say \"I'll cover you!\" and extend your flesh to protect them. Roll Persistence.",
-        "success1": ", you grow rapidly around them and take the attack for them. Any harm (including from Chaos effects) is dealt to you instead of them.", 
-        "successHeader2": "For every third 3", 
-        "success2": ", you armor yourself in extra layers of protective flesh. This instance of Harm is reduced by 1, and any extra is applied to future Harm. This ability does not reduce Chaos effects.",
-        "failure": ", you and the target both take the original harm. Your body grows beyond your intent, and remains overgrown in an obvious way until you have at least an hour to rest and recuperate. Often leads to Loose Ends."
-      },
-      {
-        "abilityName": "Limbs",
-        "description": "Expand your physical possibility with more limbs of your own design. Roll Dynamism.\n\nAll effects happen quickly, before the target(s) are able to respond.",
-        "success1": ", you gain reach and control far beyond typical combatants, and can easily engage them into focusing on you.", 
-        "successHeader2": "For every 3 above 1, choose one:", 
-        "success2": "n\nDisarm the target\n\nEngage 1 more target\n\nRender an engaged target unconscious",
-        "failure": ", your body contorts and changes, obviously and painfully, until you have a long moment to rest out of danger. You are extremely awkward and vulnerable to Harm."
-      },
-      {
-        "abilityName": "Eyes",
-        "description": "Open a few more eyes. Roll Attentiveness.",
-        "success1": ", spend 3s on the following types of vision, which last for 1 hour:\n\n(1) Heat\n(1) Night\n(1) Telescopic\n(2) Fingerprint\n(2) Anomaly Tracking\n(2) X-Ray\n(3) Reality\n(6) Future Sight", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", an additional person may use your shortcut.",
-        "failure": ", you see a Vision Of The End. You take 1 harm and receive a piece of forbidden knowledge about the end of all things, too big for the human mind to comprehend."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["I'll Cover You!", "Limbs", "Eyes"],
+      "description": [
+        "When a nearby target would be harmed, you may say \"I'll cover you!\" and extend your flesh to protect them. Roll Persistence.",
+        "Expand your physical possibility with more limbs of your own design. Roll Dynamism.\n\nAll effects happen quickly, before the target(s) are able to respond.",
+        "Open a few more eyes. Roll Attentiveness."
+      ],
+      "success1": [
+        " you grow rapidly around them and take the attack for them. Any harm (including from Chaos effects) is dealt to you instead of them.",
+        " you gain reach and control far beyond typical combatants, and can easily engage them into focusing on you.",
+        " spend 3s on the following types of vision, which last for 1 hour:\n\n(1) Heat\n(1) Night\n(1) Telescopic\n(2) Fingerprint\n(2) Anomaly Tracking\n(2) X-Ray\n(3) Reality\n(6) Future Sight"
+      ],
+      "successHeader2": ["For every third 3", "For every 3 above 1, choose one:", "For each additional 3 above 1"],
+      "success2": [
+        " you armor yourself in extra layers of protective flesh. This instance of Harm is reduced by 1, and any extra is applied to future Harm. This ability does not reduce Chaos effects.",
+        "n\nDisarm the target\n\nEngage 1 more target\n\nRender an engaged target unconscious",
+        " an additional person may use your shortcut."
+      ],
+      "failure": [
+        " you and the target both take the original harm. Your body grows beyond your intent, and remains overgrown in an obvious way until you have at least an hour to rest and recuperate. Often leads to Loose Ends.",
+        " your body contorts and changes, obviously and painfully, until you have a long moment to rest out of danger. You are extremely awkward and vulnerable to Harm.",
+        " you see a Vision Of The End. You take 1 harm and receive a piece of forbidden knowledge about the end of all things, too big for the human mind to comprehend."
+      ]
+    }
   },
   {
     "name": "Dream",
-    "abilities": [
-      {
-        "abilityName": "Nightmare",
-        "description": "Project yourself into something larger-than-life. Roll Presence.",
-        "success1": ", you may pick an illusory form and appear as that to a particular target. The form can be terrifying, beautiful, or mundane-and they believe it's your true form.", 
-        "successHeader2": "For every third 3", 
-        "success2": ", choose one before you take your form:\n\nLearn the target's worst fear\n\nLearn the target's greatest goal\n\nLearn the target's most secret desire\n\nThe target will forget you when you leave",
-        "failure": ", your true identity is emblazoned onto their mind—by night they will dream about you, by day they will think about you. For today, though, nothing happens. Add at least one Loose End."
-      },
-      {
-        "abilityName": "Naptime",
-        "description": "Blow on a pinch of sand and Roll Subtlety.",
-        "success1": ", you send a target into a sudden sleep. They'll have pleasant dreams and think they nodded off when they wake up in a few minutes.", 
-        "successHeader2": "For each additional 3 above 1", 
-        "success2": ", you may choose an additional target and send them to sleep as well.",
-        "failure": ", another target, an ally or perhaps even yourself, falls asleep instead. The fickle sand swirls in obvious ways, and the original target sees what you've done. Add at least one Loose End."
-      },
-      {
-        "abilityName": "Side of the Bed",
-        "description": "When you need to change the mood in the room, casually say \"Nice day, isn't it?\" Roll Duplicity.",
-        "success1": ", you plant an opinion in the mind of one person you're speaking to. Pick 1: Normal, Joyous, Boring, Terrible, Lonely, Important. They now believe this is the kind of day they're having. To them, all events of the day reframe to this mood.", 
-        "successHeader2": "For every third 3", 
-        "success2": ", you may speak a single sentence to layer underneath the thought-a goal, or a general belief. They strongly believe what you've said.",
-        "failure": ", they're having a terrible day and it's your fault. They will do what they can to obstruct you, even if they only barely understand your intent."
-      }
-    ]
+    "abilities": {
+      "abilityName": ["Nightmare", "Naptime", "Side of the Bed"],
+      "description": [
+        "Project yourself into something larger-than-life. Roll Presence.",
+        "Blow on a pinch of sand and Roll Subtlety.",
+        "When you need to change the mood in the room, casually say \"Nice day, isn't it?\" Roll Duplicity."
+      ],
+      "success1": [
+        " you may pick an illusory form and appear as that to a particular target. The form can be terrifying, beautiful, or mundane-and they believe it's your true form.",
+        " you send a target into a sudden sleep. They'll have pleasant dreams and think they nodded off when they wake up in a few minutes.",
+        " you plant an opinion in the mind of one person you're speaking to. Pick 1: Normal, Joyous, Boring, Terrible, Lonely, Important. They now believe this is the kind of day they're having. To them, all events of the day reframe to this mood."
+      ],
+      "successHeader2": ["For every third 3", "For each additional 3 above 1", "For every third 3"],
+      "success2": [
+        " choose one before you take your form:\n\nLearn the target's worst fear\n\nLearn the target's greatest goal\n\nLearn the target's most secret desire\n\nThe target will forget you when you leave",
+        " you may choose an additional target and send them to sleep as well.",
+        " you may speak a single sentence to layer underneath the thought-a goal, or a general belief. They strongly believe what you've said."
+      ],
+      "failure": [
+        " your true identity is emblazoned onto their mind—by night they will dream about you, by day they will think about you. For today, though, nothing happens. Add at least one Loose End.",
+        " another target, an ally or perhaps even yourself, falls asleep instead. The fickle sand swirls in obvious ways, and the original target sees what you've done. Add at least one Loose End.",
+        " they're having a terrible day and it's your fault. They will do what they can to obstruct you, even if they only barely understand your intent."
+      ]
+    }
   }
 ]

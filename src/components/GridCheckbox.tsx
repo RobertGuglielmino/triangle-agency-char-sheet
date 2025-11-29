@@ -32,7 +32,7 @@ export function GridCheckbox({
   const renderBox = (index: number) => {
     const classNameData = index < value
       ? `${fillStyle} border border-2`
-      : "bg-[#e5e7eb] border border-2";
+      : " border border-2";
 
     const { row, col } = indexToPosition(index);
     const gridStyle: React.CSSProperties = {

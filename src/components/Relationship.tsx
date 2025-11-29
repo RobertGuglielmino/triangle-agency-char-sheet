@@ -1,9 +1,29 @@
-import { useCharacter } from "../store/store";
+import { useCharacter, type Relationship } from "../store/store";
+import { CheckboxTracker } from "./CheckboxTracker";
 
-export default function Relationship() {
-    const competency = useCharacter().character.competency;
+interface RelationshipProps {
+    relationship: Relationship;
+    index: number;
+}
 
-    return (<div className="grid grid-cols-9 grid-rows-1">
-        1-9
+export default function Relationship({ relationship, index }: RelationshipProps) {
+    const state = useCharacter();
+
+    return (<div className="flex flex-col gap-4 border-2 rounded-lg border-reality bg-yellow-50 text-text p-2 h-auto">
+        <div className="flex flex-row gap-4 w-full">
+            <div className="flex flex-col">
+                <div>
+                    Name
+                </div>
+                {state.character.tracks.relationships[index].relationshipName}
+            </div>
+            <div className="flex flex-col text-right">
+                <div className="">
+                    Player
+                </div>
+                {state.character.tracks.relationships[index].relationshipPlayer}
+            </div>
+        </div>
+        <CheckboxTracker numBoxes={9} value={relationship.value} increase={() => state.incrementRelationship(index)} decrease={() => state.decrementRelationship(index)} />
     </div>)
 }

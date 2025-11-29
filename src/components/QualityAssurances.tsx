@@ -17,7 +17,7 @@ export default function QualityAssurances() {
   ];
 
   return (
-    <div className="flex flex-col font-family-poppins font-bold w-full max-w-1/4 gap-4">
+    <div className="flex flex-col font-family-poppins font-bold max-w-1/4 gap-4">
       {(Object.keys(qualities) as Array<keyof Qualities>).map(
         (quality, index) => (
           <div className="flex flex-col text-2xl gap-2" key={quality}>

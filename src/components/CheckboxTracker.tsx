@@ -29,7 +29,7 @@ export function CheckboxTracker({
       <div
         key={index}
         onClick={() => handleBoxClick(index)}
-        className={` cursor-pointer size-6 transition-all transition-duration-0.1 border-2 text-center font-bold text-sm border-reality ${classNameData}`}
+        className={`cursor-pointer size-6 transition-all transition-duration-0.1 border-2 text-center font-bold text-sm border-reality ${classNameData}`}
       >
         {index+1}
       </div>

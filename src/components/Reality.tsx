@@ -12,7 +12,7 @@ export default function Reality() {
   )[0];
 
   return (
-    <div className="flex flex-col gap-8 ">
+    <div className="flex flex-col gap-8 w=auto">
       <SectionDivider color="bg-reality">
         <div className="flex flex-col gap-4 font-family-poppins text-left">
           <div>
@@ -20,7 +20,7 @@ export default function Reality() {
               REALITY TRIGGER
             </span>
             <span className="font-bold text-2xl">
-              - {chosenReality.features[0].name}
+              {" - "}{chosenReality.features[0].name}
             </span>
             <div className="italic text-xs">
               Your GM may trigger this by spending Chaos.
@@ -42,7 +42,7 @@ export default function Reality() {
             BURNOUT RELEASE
           </span>
           <span className="font-bold text-2xl">
-            - {chosenReality.features[1].name}
+            {" - "}{chosenReality.features[1].name}
           </span>
           <div className="italic text-xs">
             Check this to see if you can cancel your burnout.
