@@ -13,10 +13,10 @@ export default function Reality() {
 
   return (
     <div className="flex flex-col gap-8 w=auto">
-      <SectionDivider color="bg-reality">
-        <div className="flex flex-col gap-4 font-family-poppins text-left">
+      <SectionDivider color="bg-reality" pointerColor="text-reality" pointer>
+        <div className="flex flex-col gap-4text-left">
           <div>
-            <span className="font-bold text-2xl text-reality">
+            <span className="font-bold text-2xl font-family-poppins text-reality">
               REALITY TRIGGER
             </span>
             <span className="font-bold text-2xl">
@@ -36,9 +36,9 @@ export default function Reality() {
           />
         </div>
       </SectionDivider>
-      <SectionDivider color="bg-reality">
-        <div className="font-family-poppins text-left">
-          <span className="font-bold text-2xl text-reality">
+      <SectionDivider color="bg-reality" pointerColor="text-reality" pointer>
+        <div className="text-left">
+          <span className="font-bold text-2xl font-family-poppins text-reality">
             BURNOUT RELEASE
           </span>
           <span className="font-bold text-2xl">

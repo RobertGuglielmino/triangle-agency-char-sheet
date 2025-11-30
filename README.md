@@ -71,3 +71,57 @@ export default defineConfig([
   },
 ])
 ```
+
+```
+triangle-agency-char-sheet
+├─ eaxmple.json
+├─ eslint.config.js
+├─ index.html
+├─ package-lock.json
+├─ package.json
+├─ pnpm-lock.yaml
+├─ public
+│  ├─ fonts
+│  │  ├─ gothicbyte.medium.ttf
+│  │  └─ runescape_uf.ttf
+│  └─ vite.svg
+├─ README.md
+├─ src
+│  ├─ App.css
+│  ├─ App.tsx
+│  ├─ assets
+│  │  └─ react.svg
+│  ├─ components
+│  │  ├─ Anomaly.tsx
+│  │  ├─ CheckboxTracker.tsx
+│  │  ├─ Compotency.tsx
+│  │  ├─ GridCheckbox.tsx
+│  │  ├─ Profile.tsx
+│  │  ├─ QualityAssurances.tsx
+│  │  ├─ Reality.tsx
+│  │  ├─ Relationship.tsx
+│  │  ├─ Relationships.tsx
+│  │  ├─ Requisitions.tsx
+│  │  ├─ SectionDivider.tsx
+│  │  ├─ TextPostProcessor.tsx
+│  │  ├─ TriangleCheckbox.tsx
+│  │  ├─ WorkLifeBalance.tsx
+│  │  └─ WorkLifeBalanceChart.tsx
+│  ├─ data
+│  │  └─ types.ts
+│  ├─ index.css
+│  ├─ main.tsx
+│  ├─ models
+│  │  ├─ anomalies.json
+│  │  ├─ competencies.json
+│  │  └─ realities.json
+│  ├─ store
+│  │  └─ store.ts
+│  └─ utils
+│     └─ redThrees.ts
+├─ tsconfig.app.json
+├─ tsconfig.json
+├─ tsconfig.node.json
+└─ vite.config.ts
+
+```

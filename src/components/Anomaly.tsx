@@ -21,7 +21,7 @@ export default function Anomaly() {
           {success1}
         </div>)}
       </div>
-      <div className="grid grid-cols-3 text-md">
+      <div className="grid grid-cols-3 gap-4 text-md">
         {abilities.successHeader2.map(successHeader2 => <div className="font-bold">
           {successHeader2},
         </div>)}

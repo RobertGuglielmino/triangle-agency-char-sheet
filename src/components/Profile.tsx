@@ -2,24 +2,24 @@ import { useCharacter } from "../store/store";
 import compotencies from "../models/competencies.json";
 import realities from "../models/realities.json";
 import anomalies from "../models/anomalies.json"
+import AvatarUploader from "./AvatarUploader";
 
 export default function Profile() {
   const state = useCharacter();
   const character = state.character;
   const headers = ["Name", "Pronouns", "Coffee", "Appearance", "Manifestation", "Lifestyle"];
   const info = [
-    character.name,
-    character.pronouns,
-    character.coffee,
-    character.appearance,
-    character.manifestation,
-    character.lifestyle
+    {"value": character.name, "onChange": (input: string) => state.setName(input)},
+    {"value": character.pronouns, "onChange": (input: string) => state.setPronouns(input)},
+    {"value": character.coffee, "onChange": (input: string) => state.setCoffee(input)},
+    {"value": character.appearance, "onChange": (input: string) => state.setAppearance(input)},
+    {"value": character.manifestation, "onChange": (input: string) => state.setManifestation(input)},
+    {"value": character.lifestyle, "onChange": (input: string) => state.setLifestyle(input)},
   ];
 
   return (
-    <div className="flex flex-col w-full text-xl h-full">
-      <input type="image" placeholder="char"  className="size-80"></input>
-      <image></image>
+    <div className="flex flex-col w-full text-xl h-full gap-8">
+      <AvatarUploader />
       <div className="flex flex-row justify-between">
         <div className="flex flex-col justify-evenly font-family-poppins font-bold">
           {headers.map((header) => (
@@ -27,8 +27,8 @@ export default function Profile() {
           ))}
         </div>
         <div className="flex flex-col justify-evenly text-center">
-          {info.map((i) => (
-            <div>{i}</div>
+          {info.map((i, index) => (
+            <input placeholder={`${headers[index].toLowerCase()}`} className="text-right border-b border-gray-200" type="text" value={i.value} onChange={(e) => i.onChange(e.target.value)}></input>
           ))}
         </div>
       </div>
@@ -45,7 +45,7 @@ export default function Profile() {
           </select>
         </div>
         <div className="flex flew-row justify-between ">
-          COMPOTENCY: <select className="text-compotency text-right" value={character.competency} onChange={(e) => state.setCompotency(e.target.value)}>
+          COMPETENCY: <select className="text-competency text-right" value={character.competency} onChange={(e) => state.setCompetency(e.target.value)}>
             {compotencies.map((c) => <option value={c.name}>{c.name}</option>)}
           </select>
         </div>
@@ -70,7 +70,7 @@ export default function Profile() {
         </div>
       </div>
 
-      <div className="flex justify-center gap-4 font-roboto mt-auto">
+      <div className="flex justify-center gap-4 mt-auto">
         <button className="size-auto p-2 border-2 border-text rounded-lg text-white bg-text cursor-pointer" onClick={() => state.viewCharacter()}>Character</button>
         <button className="size-auto p-2 border-2 border-text rounded-lg text-white bg-text cursor-pointer" onClick={() => state.viewTracks()}>Tracks</button>
         <button className="size-auto p-2 border-2 border-text rounded-lg text-white bg-text cursor-pointer" onClick={() => state.viewNotes()}>Notes</button>

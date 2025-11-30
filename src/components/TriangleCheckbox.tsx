@@ -31,7 +31,7 @@ export function TriangleCheckbox({ quality }: TriangleCheckboxProps) {
         onClick={() => handleBoxClick(index)}
         style={boxStyle}
         className={`cursor-pointer aspect-square transition-all transition-duration-0.1 ${
-          isFilled ? "bg-compotency" : "bg-gray-100"
+          isFilled ? "bg-competency" : "bg-gray-100"
         }`}
       />
     );

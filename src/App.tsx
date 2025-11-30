@@ -1,15 +1,13 @@
-import { useState } from "react";
 import "./App.css";
 import Profile from "./components/Profile";
 import Anomaly from "./components/Anomaly";
-import Competency from "./components/Compotency";
 import Reality from "./components/Reality";
 import QualityAssurances from "./components/QualityAssurances";
-import { TextPostProcessor } from "./components/TextPostProcessor";
 import { useCharacter } from "./store/store";
 import WorkLifeBalance from "./components/WorkLifeBalance";
 import Relationships from "./components/Relationships";
-import Requisitions from "./components/Requisitions";
+import Competency from "./components/Competency";
+// import Requisitions from "./components/Requisitions";
 
 function App() {
   const character = useCharacter();
@@ -18,13 +16,18 @@ function App() {
   const showTracks = route === "tracks";
   const showNotes = route === "notes";
 
+  const crolfFormatting = character.character.name === "crolf" ?
+    "text-white bg-gray-900 font-runescape" 
+    : "font-roboto text-text";
+
+
   const realityCompetencyOrdering = [
     {
       "score": character.character.tracks.wlbReality,
       "component": <Reality />
     },
     {
-      "score": character.character.tracks.wlbCompotency,
+      "score": character.character.tracks.wlbCompetency,
       "component": <Competency />
     }
   ]
@@ -35,7 +38,7 @@ function App() {
       "component": <Anomaly />
     },
     {
-      "score": Math.max(character.character.tracks.wlbReality, character.character.tracks.wlbCompotency),
+      "score": Math.max(character.character.tracks.wlbReality, character.character.tracks.wlbCompetency),
       "component": <div className="flex flex-col grow gap-16 ">
         {realityCompetencyOrdering.sort((a, b) => b.score - a.score).map(c => c.component)}
       </div>
@@ -46,35 +49,34 @@ function App() {
 TODO:
 
 image upload
-text inputs
 relationship formatting
-cookies
-3 postprocessing
+
 */
 
+  
 
   return (
-    <TextPostProcessor>
-      <div className="flex flex-row gap-8 m-8 justify-between font-roboto text-text h-full">
-        <div className="max-w-1/4 ">
+      <div className={`flex flex-row gap-8 p-8 justify-between h-screen transition-all transition-duration-0.1 ${crolfFormatting}`}>
+        <div className="max-w-1/5 shrink-0">
           <Profile />
         </div>
         {showCharacter && (
-          <div className="flex flex-row grow gap-12 w-auto">
+          <div className="flex flex-row grow gap-12 w-full">
             {anomalyOrdering.sort((a, b) => b.score - a.score).map(c => c.component)}
           </div>
         )}
-        <input type="text"></input>
-        {showTracks && <div className="flex flex-row gap-8">
+        {/* <input type="text"></input> */}
+        {showTracks && <div className="flex gap-8">
           <WorkLifeBalance />
           <Relationships />
+
+
           {/* <Requisitions /> */}
         </div>}
         {showNotes &&
-          <textarea value={character.character.notes} onChange={(e) => character.updateNotes(e.target.value)} placeholder="Notes" className="p-1 text-2xl bg-gray-100 size-full resize-none " />}
+          <textarea value={character.character.notes} onChange={(e) => character.updateNotes(e.target.value)} placeholder="Notes" className="p-1 text-2xl border-l-2 border-gray-500 size-full resize-none " />}
         <QualityAssurances />
       </div>
-    </TextPostProcessor>
   );
 }
 
